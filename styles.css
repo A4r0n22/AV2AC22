@@ -1,0 +1,78 @@
+:root {
+    --green: #1db954;
+    --bg: #121212;
+    --card: #181818;
+    --text: #ffffff;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.players {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.player {
+    background-color: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+}
+
+audio {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+button {
+    background-color: var(--green);
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 40px;
+    background-color: #181818;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+}
+
+th {
+    background-color: #202020;
+    color: #b3b3b3;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #282828;
+}
+
+td {
+    color: #ffffff;
+    border-bottom: 1px solid #282828;
+}
+
+tr:hover {
+    background-color: #202020;
+}
+

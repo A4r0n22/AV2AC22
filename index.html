@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Formats d'àudio HTML5</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>ContandoLunares</h1>
+
+<section class="players">
+
+    <div class="player">
+        <h3>MP3</h3>
+        <audio id="audio1" controls>
+            <source src="audio/audio.mp3" type="audio/mpeg">
+        </audio>
+        <div class="controls">
+            <button onclick="playAudio('audio1')">Play</button>
+            <button onclick="pauseAudio('audio1')">Pausa</button>
+            <button onclick="volumeUp('audio1')">Volum +</button>
+            <button onclick="volumeDown('audio1')">Volum -</button>
+            <button onclick="forward('audio1')">+5 segons</button>
+            <button onclick="rewind('audio1')">-5 segons</button>
+            <button onclick="speedUp('audio1')">Velocitat +</button>
+            <button onclick="speedDown('audio1')">Velocitat -</button>
+            <button onclick="toggleMute('audio1')">Mute / Unmute</button>
+        </div>
+    </div>
+
+    <div class="player">
+        <h3>OGG Vorbis</h3>
+        <audio id="audio2" controls>
+            <source src="audio/audio.ogg" type="audio/ogg">
+        </audio>
+        <div class="controls">
+            <button onclick="playAudio('audio2')">Play</button>
+            <button onclick="pauseAudio('audio2')">Pausa</button>
+            <button onclick="volumeUp('audio2')">Volum +</button>
+            <button onclick="volumeDown('audio2')">Volum -</button>
+            <button onclick="forward('audio2')">+5 segons</button>
+            <button onclick="rewind('audio2')">-5 segons</button>
+            <button onclick="speedUp('audio2')">Velocitat +</button>
+            <button onclick="speedDown('audio2')">Velocitat -</button>
+            <button onclick="toggleMute('audio2')">Mute / Unmute</button>
+        </div>
+    </div>
+
+    <div class="player">
+        <h3>WAV</h3>
+        <audio id="audio3" controls>
+            <source src="audio/audio.wav" type="audio/wav">
+        </audio>
+        <div class="controls">
+            <button onclick="playAudio('audio3')">Play</button>
+            <button onclick="pauseAudio('audio3')">Pausa</button>
+            <button onclick="volumeUp('audio3')">Volum +</button>
+            <button onclick="volumeDown('audio3')">Volum -</button>
+            <button onclick="forward('audio3')">+5 segons</button>
+            <button onclick="rewind('audio3')">-5 segons</button>
+            <button onclick="speedUp('audio3')">Velocitat +</button>
+            <button onclick="speedDown('audio3')">Velocitat -</button>
+            <button onclick="toggleMute('audio3')">Mute / Unmute</button>
+        </div>
+    </div>
+
+    <div class="player">
+        <h3>FLAC</h3>
+        <audio id="audio4" controls>
+            <source src="audio/audio.flac" type="audio/flac">
+        </audio>
+        <div class="controls">
+            <button onclick="playAudio('audio4')">Play</button>
+            <button onclick="pauseAudio('audio4')">Pausa</button>
+            <button onclick="volumeUp('audio4')">Volum +</button>
+            <button onclick="volumeDown('audio4')">Volum -</button>
+            <button onclick="forward('audio4')">+5 segons</button>
+            <button onclick="rewind('audio4')">-5 segons</button>
+            <button onclick="speedUp('audio4')">Velocitat +</button>
+            <button onclick="speedDown('audio4')">Velocitat -</button>
+            <button onclick="toggleMute('audio4')">Mute / Unmute</button>
+        </div>
+    </div>
+
+    <div class="player">
+        <h3>AAC (M4A)</h3>
+        <audio id="audio5" controls>
+            <source src="audio/audio.m4a" type="audio/mp4">
+        </audio>
+        <div class="controls">
+            <button onclick="playAudio('audio5')">Play</button>
+            <button onclick="pauseAudio('audio5')">Pausa</button>
+            <button onclick="volumeUp('audio5')">Volum +</button>
+            <button onclick="volumeDown('audio5')">Volum -</button>
+            <button onclick="forward('audio5')">+5 segons</button>
+            <button onclick="rewind('audio5')">-5 segons</button>
+            <button onclick="speedUp('audio5')">Velocitat +</button>
+            <button onclick="speedDown('audio5')">Velocitat -</button>
+            <button onclick="toggleMute('audio5')">Mute / Unmute</button>
+        </div>
+    </div>
+
+    <div class="player">
+        <h3>AAC</h3>
+        <audio id="audio6" controls>
+            <source src="audio/audio.aac" type="audio/aac">
+        </audio>
+        <div class="controls">
+            <button onclick="playAudio('audio6')">Play</button>
+            <button onclick="pauseAudio('audio6')">Pausa</button>
+            <button onclick="volumeUp('audio6')">Volum +</button>
+            <button onclick="volumeDown('audio6')">Volum -</button>
+            <button onclick="forward('audio6')">+5 segons</button>
+            <button onclick="rewind('audio6')">-5 segons</button>
+            <button onclick="speedUp('audio6')">Velocitat +</button>
+            <button onclick="speedDown('audio6')">Velocitat -</button>
+            <button onclick="toggleMute('audio6')">Mute / Unmute</button>
+        </div>
+    </div>
+    <table>
+    <tr>
+        <th>Format</th>
+        <th>Còdec</th>
+        <th>Compressió</th>
+        <th>Qualitat</th>
+        <th>Mida aproximada</th>
+        <th>Diferències principals</th>
+        <th>Cas d’ús / Idoneïtat</th>
+    </tr>
+    <tr>
+        <td>MP3</td>
+        <td>MPEG Audio Layer III</td>
+        <td>Amb pèrdua</td>
+        <td>Bona</td>
+        <td>Petita</td>
+        <td>Elimina freqüències poc perceptibles per l’oïda humana</td>
+        <td>Streaming web, música online, compatibilitat universal</td>
+    </tr>
+    <tr>
+        <td>OGG Vorbis</td>
+        <td>Vorbis</td>
+        <td>Amb pèrdua</td>
+        <td>Molt bona</td>
+        <td>Mitjana</td>
+        <td>Còdec lliure amb millor qualitat que MP3 a igual bitrate</td>
+        <td>Webs lliures, videojocs, streaming sense llicències</td>
+    </tr>
+    <tr>
+        <td>WAV</td>
+        <td>PCM</td>
+        <td>Sense pèrdua</td>
+        <td>Excel·lent</td>
+        <td>Molt gran</td>
+        <td>No aplica compressió, emmagatzema el so en brut</td>
+        <td>Edició d’àudio, enregistrament professional</td>
+    </tr>
+    <tr>
+        <td>FLAC</td>
+        <td>FLAC</td>
+        <td>Sense pèrdua</td>
+        <td>Excel·lent</td>
+        <td>Gran</td>
+        <td>Comprimeix sense perdre informació de l’àudio original</td>
+        <td>Arxiu musical, alta fidelitat, emmagatzematge</td>
+    </tr>
+    <tr>
+        <td>AAC (M4A)</td>
+        <td>Advanced Audio Coding</td>
+        <td>Amb pèrdua</td>
+        <td>Molt bona</td>
+        <td>Petita</td>
+        <td>Millor qualitat que MP3 a baix bitrate</td>
+        <td>Dispositius mòbils, streaming, ecosistema Apple</td>
+    </tr>
+    <tr>
+        <td>AAC</td>
+        <td>Advanced Audio Coding</td>
+        <td>Amb pèrdua</td>
+        <td>Molt bona</td>
+        <td>Petita</td>
+        <td>Optimitzat per a eficiència i consum reduït</td>
+        <td>Streaming, Bluetooth, aplicacions multimèdia</td>
+    </tr>
+</table>
+
+
+</section>
+
+<script src="player.js"></script>
+</body>
+</html>
